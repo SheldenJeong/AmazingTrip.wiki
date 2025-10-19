@@ -49,7 +49,7 @@ RapidAPI: https://rapidapi.com/ (다양한 여행 API들을 한 곳에서 관리
 Postman API Network: https://www.postman.com/api-network/ (API 테스트 및 문서화)
 
 
-한국 여행 정보 API
+한국 여행 정보 API - 국가 정보 자원관리원 화재로 서비스 중
 
 한국관광공사 Tour API: https://api.visitkorea.or.kr/
 
