@@ -4,7 +4,7 @@ Google Maps API를 활용한 관광지 정보 시스템으로 설계를 업데�
 [1 tool called]
 
 ## Google Maps API 기반 여행 예약 서비스 설계
-
+https://developers.google.com/maps/documentation/javascript?hl=ko
 ### 1. Google Maps API 활용 전략
 
 **사용할 Google API들:**
